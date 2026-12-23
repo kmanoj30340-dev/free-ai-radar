@@ -1,0 +1,150 @@
+{
+  "updated_at": "2026-12-23 08:16 UTC",
+  "providers_up": 8,
+  "providers_total": 8,
+  "free_models_count": 18,
+  "providers": [
+    {
+      "name": "Groq",
+      "url": "https://api.groq.com/openai/v1/models",
+      "auth_expected": true,
+      "free_tier": "High-speed LPU free tier",
+      "link": "https://console.groq.com",
+      "status": "UP",
+      "code": 401,
+      "latency_ms": 86
+    },
+    {
+      "name": "Google Gemini API",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "auth_expected": true,
+      "free_tier": "Generous free RPM/RPD",
+      "link": "https://aistudio.google.com",
+      "status": "UP",
+      "code": 403,
+      "latency_ms": 60
+    },
+    {
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models",
+      "auth_expected": false,
+      "free_tier": "Dozens of $0 free models",
+      "link": "https://openrouter.ai",
+      "status": "UP",
+      "code": 200,
+      "latency_ms": 43
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://api.mistral.ai/v1/models",
+      "auth_expected": true,
+      "free_tier": "Free Experiment tier",
+      "link": "https://console.mistral.ai",
+      "status": "UP",
+      "code": 401,
+      "latency_ms": 219
+    },
+    {
+      "name": "Cerebras",
+      "url": "https://api.cerebras.ai/v1/models",
+      "auth_expected": true,
+      "free_tier": "Ultra-fast free tier",
+      "link": "https://cloud.cerebras.ai",
+      "status": "UP",
+      "code": 403,
+      "latency_ms": 205
+    },
+    {
+      "name": "SambaNova",
+      "url": "https://api.sambanova.ai/v1/models",
+      "auth_expected": true,
+      "free_tier": "Free Llama/DeepSeek API",
+      "link": "https://cloud.sambanova.ai",
+      "status": "UP",
+      "code": 200,
+      "latency_ms": 108
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/api/models?sort=trendingScore&limit=1",
+      "auth_expected": false,
+      "free_tier": "Free Inference Providers",
+      "link": "https://huggingface.co",
+      "status": "UP",
+      "code": 200,
+      "latency_ms": 141
+    },
+    {
+      "name": "Pollinations AI",
+      "url": "https://text.pollinations.ai/models",
+      "auth_expected": false,
+      "free_tier": "100% Free, No API Key",
+      "link": "https://pollinations.ai",
+      "status": "UP",
+      "code": 200,
+      "latency_ms": 49
+    }
+  ],
+  "hf_trending": [
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "likes": 2440,
+      "downloads": 29753,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "likes": 1547,
+      "downloads": 36579,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 4766,
+      "downloads": 152991,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 11351,
+      "downloads": 475674,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "likes": 871,
+      "downloads": 11344,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "likes": 889,
+      "downloads": 7771,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "apple/FLiTo",
+      "likes": 889,
+      "downloads": 68196,
+      "pipeline_tag": "image-to-3d"
+    },
+    {
+      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "likes": 759,
+      "downloads": 2018639,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "LoyalAI/loyal-6gb",
+      "likes": 848,
+      "downloads": 340642,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "likes": 844,
+      "downloads": 2160199,
+      "pipeline_tag": "image-text-to-text"
+    }
+  ]
+}
