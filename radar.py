@@ -114,12 +114,15 @@ def main():
             "models": free_models,
         }, f, indent=2)
 
+    host = "https://" + "img.shields.io/badge/"
+    ts_safe = now_utc.replace(" ", "%20").replace("-", "--")
+    b1 = "![Updated]" + "(" + host + "Auto--Updated-" + ts_safe + "-00c853?style=flat-square)"
+    b2 = "![Providers]" + "(" + host + f"Providers%20Online-{up_count}%2F{len(provider_results)}-2979ff?style=flat-square)"
+    b3 = "![Free Models]" + "(" + host + f"Live%20$0%20Models-{len(free_models)}-ff6d00?style=flat-square)"
     lines = [
         "# ⚡ Free AI Radar — Live Free LLM APIs & Models Tracker",
         "",
-        f"[https://img.shields.io/badge/Auto--Updated-{now_utc.replace(' ', '%20'].replace('-', '--')}-00c853?style=flat-square) "
-        f"[https://img.shields.io/badge/Providers%20Online-{up_count}%2F{len(provider_results]}-2979ff?style=flat-square) "
-        f"[https://img.shields.io/badge/Live%20$0%20Models-{len(free_models]}-ff6d00?style=flat-square)",
+        f"{b1} {b2} {b3}",
         "",
         "> **Zero-maintenance, live-monitored directory of free AI APIs, real-time gateway latency, and working `$0/1M token` LLM models.** Updated automatically every 6 hours via GitHub Actions.",
         "",
