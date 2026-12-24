@@ -1,6 +1,6 @@
 # ⚡ Free AI Radar — Live Free LLM APIs & Models Tracker
 
-![Updated](https://img.shields.io/badge/Auto--Updated-2026--12--23%2018:31%20UTC-00c853?style=flat-square) ![Providers](https://img.shields.io/badge/Providers%20Online-8%2F8-2979ff?style=flat-square) ![Free Models](https://img.shields.io/badge/Live%20$0%20Models-18-ff6d00?style=flat-square)
+![Updated](https://img.shields.io/badge/Auto--Updated-2026--12--24%2004:27%20UTC-00c853?style=flat-square) ![Providers](https://img.shields.io/badge/Providers%20Online-8%2F8-2979ff?style=flat-square) ![Free Models](https://img.shields.io/badge/Live%20$0%20Models-18-ff6d00?style=flat-square)
 
 > **Zero-maintenance, live-monitored directory of free AI APIs, real-time gateway latency, and working `$0/1M token` LLM models.** Updated automatically every 6 hours via GitHub Actions.
 
@@ -10,14 +10,14 @@
 
 | Provider | Status | Latency | Free Tier | Link |
 | :--- | :---: | :---: | :--- | :---: |
-| **Groq** | 🟢 UP | `144 ms` | High-speed LPU free tier | [Get Key](https://console.groq.com) |
-| **Google Gemini API** | 🟢 UP | `71 ms` | Generous free RPM/RPD | [Get Key](https://aistudio.google.com) |
-| **OpenRouter** | 🟢 UP | `52 ms` | Dozens of $0 free models | [Get Key](https://openrouter.ai) |
-| **Mistral AI** | 🟢 UP | `178 ms` | Free Experiment tier | [Get Key](https://console.mistral.ai) |
-| **Cerebras** | 🟢 UP | `198 ms` | Ultra-fast free tier | [Get Key](https://cloud.cerebras.ai) |
-| **SambaNova** | 🟢 UP | `267 ms` | Free Llama/DeepSeek API | [Get Key](https://cloud.sambanova.ai) |
-| **Hugging Face** | 🟢 UP | `73 ms` | Free Inference Providers | [Get Key](https://huggingface.co) |
-| **Pollinations AI** | 🟢 UP | `117 ms` | 100% Free, No API Key | [Get Key](https://pollinations.ai) |
+| **Groq** | 🟢 UP | `225 ms` | High-speed LPU free tier | [Get Key](https://console.groq.com) |
+| **Google Gemini API** | 🟢 UP | `23 ms` | Generous free RPM/RPD | [Get Key](https://aistudio.google.com) |
+| **OpenRouter** | 🟢 UP | `103 ms` | Dozens of $0 free models | [Get Key](https://openrouter.ai) |
+| **Mistral AI** | 🟢 UP | `141 ms` | Free Experiment tier | [Get Key](https://console.mistral.ai) |
+| **Cerebras** | 🟢 UP | `48 ms` | Ultra-fast free tier | [Get Key](https://cloud.cerebras.ai) |
+| **SambaNova** | 🟢 UP | `263 ms` | Free Llama/DeepSeek API | [Get Key](https://cloud.sambanova.ai) |
+| **Hugging Face** | 🟢 UP | `34 ms` | Free Inference Providers | [Get Key](https://huggingface.co) |
+| **Pollinations AI** | 🟢 UP | `101 ms` | 100% Free, No API Key | [Get Key](https://pollinations.ai) |
 
 ## 🆓 Live $0 Free LLM Models (Top 18 of 18 via OpenRouter)
 
@@ -46,16 +46,16 @@
 
 | Model | Task | Likes | Downloads |
 | :--- | :--- | :---: | :---: |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | `image-text-to-text` | ❤️ 2,505 | ⬇️ 34,632 |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | `image-text-to-text` | ❤️ 1,609 | ⬇️ 45,627 |
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | `image-text-to-text` | ❤️ 4,817 | ⬇️ 175,509 |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | `image-text-to-text` | ❤️ 11,414 | ⬇️ 496,288 |
-| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | `text-generation` | ❤️ 891 | ⬇️ 14,012 |
-| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) | `image-text-to-text` | ❤️ 901 | ⬇️ 8,832 |
-| [apple/FLiTo](https://huggingface.co/apple/FLiTo) | `image-to-3d` | ❤️ 916 | ⬇️ 75,403 |
-| [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) | `image-text-to-text` | ❤️ 787 | ⬇️ 2,408,280 |
-| [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | `image-text-to-text` | ❤️ 884 | ⬇️ 2,794,246 |
-| [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb) | `text-generation` | ❤️ 865 | ⬇️ 386,094 |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | `image-text-to-text` | ❤️ 2,556 | ⬇️ 34,632 |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | `image-text-to-text` | ❤️ 1,680 | ⬇️ 45,627 |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | `image-text-to-text` | ❤️ 4,883 | ⬇️ 175,509 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | `image-text-to-text` | ❤️ 11,498 | ⬇️ 496,288 |
+| [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | `text-generation` | ❤️ 954 | ⬇️ 14,012 |
+| [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) | `image-text-to-text` | ❤️ 934 | ⬇️ 8,832 |
+| [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) | `image-text-to-text` | ❤️ 844 | ⬇️ 2,408,280 |
+| [apple/FLiTo](https://huggingface.co/apple/FLiTo) | `image-to-3d` | ❤️ 963 | ⬇️ 75,403 |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | `text-generation` | ❤️ 624 | ⬇️ 328 |
+| [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | `image-text-to-text` | ❤️ 950 | ⬇️ 2,794,246 |
 
 ## 🧩 Free Public JSON API (Use in Your Apps)
 
