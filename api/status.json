@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 04:04 UTC",
+  "updated_at": "2026-12-26 12:14 UTC",
   "providers_up": 8,
   "providers_total": 8,
   "free_models_count": 18,
@@ -12,7 +12,7 @@
       "link": "https://console.groq.com",
       "status": "UP",
       "code": 401,
-      "latency_ms": 88
+      "latency_ms": 129
     },
     {
       "name": "Google Gemini API",
@@ -22,7 +22,7 @@
       "link": "https://aistudio.google.com",
       "status": "UP",
       "code": 403,
-      "latency_ms": 44
+      "latency_ms": 78
     },
     {
       "name": "OpenRouter",
@@ -32,7 +32,7 @@
       "link": "https://openrouter.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 32
+      "latency_ms": 42
     },
     {
       "name": "Mistral AI",
@@ -42,7 +42,7 @@
       "link": "https://console.mistral.ai",
       "status": "UP",
       "code": 401,
-      "latency_ms": 219
+      "latency_ms": 448
     },
     {
       "name": "Cerebras",
@@ -52,7 +52,7 @@
       "link": "https://cloud.cerebras.ai",
       "status": "UP",
       "code": 403,
-      "latency_ms": 117
+      "latency_ms": 187
     },
     {
       "name": "SambaNova",
@@ -62,7 +62,7 @@
       "link": "https://cloud.sambanova.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 81
+      "latency_ms": 233
     },
     {
       "name": "Hugging Face",
@@ -72,7 +72,7 @@
       "link": "https://huggingface.co",
       "status": "UP",
       "code": 200,
-      "latency_ms": 105
+      "latency_ms": 131
     },
     {
       "name": "Pollinations AI",
@@ -82,69 +82,69 @@
       "link": "https://pollinations.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 45
+      "latency_ms": 87
     }
   ],
   "hf_trending": [
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "likes": 1938,
-      "downloads": 64525,
+      "likes": 1968,
+      "downloads": 74938,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "likes": 2783,
-      "downloads": 47052,
+      "likes": 2799,
+      "downloads": 49818,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "zai-org/GLM-5.4",
-      "likes": 863,
-      "downloads": 9103,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "likes": 1094,
-      "downloads": 18818,
+      "likes": 886,
+      "downloads": 11852,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "likes": 5114,
-      "downloads": 210061,
+      "likes": 5136,
+      "downloads": 222338,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 11735,
-      "downloads": 536454,
+      "likes": 11766,
+      "downloads": 552260,
       "pipeline_tag": "image-text-to-text"
     },
     {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "likes": 1104,
+      "downloads": 20602,
+      "pipeline_tag": "text-generation"
+    },
+    {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "likes": 965,
-      "downloads": 3129709,
+      "likes": 978,
+      "downloads": 3483991,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "likes": 1110,
-      "downloads": 3696798,
+      "likes": 1130,
+      "downloads": 4087239,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "FermionResearch/Neutrino-2",
-      "likes": 441,
-      "downloads": 5666,
+      "likes": 471,
+      "downloads": 8989,
       "pipeline_tag": "text-generation"
     },
     {
-      "id": "apple/FLiTo",
-      "likes": 1030,
-      "downloads": 91089,
-      "pipeline_tag": "image-to-3d"
+      "id": "Lightricks/LTX-2.5",
+      "likes": 17323,
+      "downloads": 3760844,
+      "pipeline_tag": "image-to-video"
     }
   ]
 }
