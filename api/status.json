@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 04:11 UTC",
-  "providers_up": 8,
+  "updated_at": "2026-12-28 15:18 UTC",
+  "providers_up": 7,
   "providers_total": 8,
   "free_models_count": 18,
   "providers": [
@@ -12,7 +12,7 @@
       "link": "https://console.groq.com",
       "status": "UP",
       "code": 401,
-      "latency_ms": 199
+      "latency_ms": 128
     },
     {
       "name": "Google Gemini API",
@@ -22,7 +22,7 @@
       "link": "https://aistudio.google.com",
       "status": "UP",
       "code": 403,
-      "latency_ms": 83
+      "latency_ms": 59
     },
     {
       "name": "OpenRouter",
@@ -32,7 +32,7 @@
       "link": "https://openrouter.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 46
+      "latency_ms": 45
     },
     {
       "name": "Mistral AI",
@@ -42,7 +42,7 @@
       "link": "https://console.mistral.ai",
       "status": "UP",
       "code": 401,
-      "latency_ms": 172
+      "latency_ms": 234
     },
     {
       "name": "Cerebras",
@@ -50,9 +50,9 @@
       "auth_expected": true,
       "free_tier": "Ultra-fast free tier",
       "link": "https://cloud.cerebras.ai",
-      "status": "UP",
-      "code": 403,
-      "latency_ms": 185
+      "status": "DEGRADED",
+      "code": 429,
+      "latency_ms": 123
     },
     {
       "name": "SambaNova",
@@ -62,7 +62,7 @@
       "link": "https://cloud.sambanova.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 264
+      "latency_ms": 98
     },
     {
       "name": "Hugging Face",
@@ -72,7 +72,7 @@
       "link": "https://huggingface.co",
       "status": "UP",
       "code": 200,
-      "latency_ms": 80
+      "latency_ms": 97
     },
     {
       "name": "Pollinations AI",
@@ -82,68 +82,68 @@
       "link": "https://pollinations.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 98
+      "latency_ms": 142
     }
   ],
   "hf_trending": [
     {
       "id": "zai-org/GLM-5.4",
-      "likes": 1085,
-      "downloads": 14124,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "likes": 2199,
-      "downloads": 83905,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "likes": 2979,
-      "downloads": 52407,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 11998,
-      "downloads": 567520,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "likes": 5340,
-      "downloads": 235891,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "FermionResearch/Neutrino-2",
-      "likes": 636,
-      "downloads": 12050,
+      "likes": 1144,
+      "downloads": 16497,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "TelegramMessenger/TinyASR",
-      "likes": 673,
+      "likes": 918,
       "downloads": 0,
       "pipeline_tag": "automatic-speech-recognition"
     },
     {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "likes": 1235,
-      "downloads": 22136,
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "likes": 2244,
+      "downloads": 90848,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "likes": 3015,
+      "downloads": 55069,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 12063,
+      "downloads": 582664,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "likes": 664,
+      "downloads": 14797,
       "pipeline_tag": "text-generation"
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 5379,
+      "downloads": 246100,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "likes": 603,
-      "downloads": 1166392,
+      "likes": 608,
+      "downloads": 1419588,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "tencent/Hy4.1-flash",
+      "likes": 493,
+      "downloads": 7959,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "inclusionAI/Ling-3.3-flash",
-      "likes": 454,
-      "downloads": 2934,
+      "likes": 476,
+      "downloads": 4141,
       "pipeline_tag": "image-text-to-text"
     }
   ]
