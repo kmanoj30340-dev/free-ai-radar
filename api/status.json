@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 23:06 UTC",
+  "updated_at": "2027-01-02 04:24 UTC",
   "providers_up": 8,
   "providers_total": 8,
   "free_models_count": 18,
@@ -12,7 +12,7 @@
       "link": "https://console.groq.com",
       "status": "UP",
       "code": 401,
-      "latency_ms": 114
+      "latency_ms": 115
     },
     {
       "name": "Google Gemini API",
@@ -22,7 +22,7 @@
       "link": "https://aistudio.google.com",
       "status": "UP",
       "code": 403,
-      "latency_ms": 63
+      "latency_ms": 90
     },
     {
       "name": "OpenRouter",
@@ -32,7 +32,7 @@
       "link": "https://openrouter.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 33
+      "latency_ms": 49
     },
     {
       "name": "Mistral AI",
@@ -42,7 +42,7 @@
       "link": "https://console.mistral.ai",
       "status": "UP",
       "code": 401,
-      "latency_ms": 196
+      "latency_ms": 227
     },
     {
       "name": "Cerebras",
@@ -52,7 +52,7 @@
       "link": "https://cloud.cerebras.ai",
       "status": "UP",
       "code": 403,
-      "latency_ms": 62
+      "latency_ms": 172
     },
     {
       "name": "SambaNova",
@@ -62,7 +62,7 @@
       "link": "https://cloud.sambanova.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 238
+      "latency_ms": 143
     },
     {
       "name": "Hugging Face",
@@ -72,7 +72,7 @@
       "link": "https://huggingface.co",
       "status": "UP",
       "code": 200,
-      "latency_ms": 48
+      "latency_ms": 171
     },
     {
       "name": "Pollinations AI",
@@ -82,69 +82,69 @@
       "link": "https://pollinations.ai",
       "status": "UP",
       "code": 200,
-      "latency_ms": 47
+      "latency_ms": 56
     }
   ],
   "hf_trending": [
     {
       "id": "TelegramMessenger/TinyASR",
-      "likes": 4186,
+      "likes": 4274,
       "downloads": 284439,
       "pipeline_tag": "automatic-speech-recognition"
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
-      "likes": 1069,
+      "likes": 1105,
       "downloads": 6204,
       "pipeline_tag": "any-to-any"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 12832,
+      "likes": 12878,
       "downloads": 657885,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "sand-ai/MAGI-2",
-      "likes": 741,
+      "likes": 764,
       "downloads": 3198,
       "pipeline_tag": "text-to-video"
     },
     {
       "id": "neuphonic/neutts-mini-1",
-      "likes": 1082,
+      "likes": 1111,
       "downloads": 24637,
       "pipeline_tag": "text-to-speech"
     },
     {
-      "id": "FermionResearch/Neutrino-2",
-      "likes": 1290,
-      "downloads": 22745,
-      "pipeline_tag": "text-generation"
-    },
-    {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "likes": 5529,
+      "likes": 5563,
       "downloads": 53237403,
       "pipeline_tag": "image-text-to-text"
     },
     {
+      "id": "FermionResearch/Neutrino-2",
+      "likes": 1302,
+      "downloads": 22745,
+      "pipeline_tag": "text-generation"
+    },
+    {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "likes": 2669,
+      "likes": 2694,
       "downloads": 120281,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Lightricks/LTX-2.5",
-      "likes": 18441,
+      "likes": 18487,
       "downloads": 3978334,
       "pipeline_tag": "image-to-video"
     },
     {
-      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "likes": 3360,
-      "downloads": 66182,
-      "pipeline_tag": "image-text-to-text"
+      "id": "riverai-org/River-1-Base",
+      "likes": 429,
+      "downloads": 15,
+      "pipeline_tag": "text-generation"
     }
   ]
 }
